@@ -46,7 +46,7 @@ a{color:inherit}
 header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;padding-inline:max(5vw,16px)}
 header .wrap{display:flex;align-items:center;gap:24px;min-height:68px}
 .logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;flex:none}
-.logo b{font:600 30px/1 "Barlow Semi Condensed",sans-serif;letter-spacing:.04em}
+.logo{align-items:center}.logo img{display:block;height:40px;width:auto}
 .logo span{font-size:13px;color:#9fd6ee}
 nav{display:flex;gap:22px;margin-inline-start:auto}
 nav a{text-decoration:none;font-weight:500;color:#d7ecf7}
@@ -133,7 +133,7 @@ form small{color:var(--soft);font-size:13px}
 /* footer */
 footer{background:var(--navy);color:#b9d6e6;padding:36px max(5vw,16px)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
-footer .logo b{color:#fff}
+footer .logo img{height:34px}
 .wa{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:20}
 .wa svg{width:30px;height:30px;fill:#fff}
 </style>
@@ -144,7 +144,7 @@ footer .logo b{color:#fff}
 
 <header>
  <div class="wrap">
-  <a class="logo" href="#inicio" aria-label="Longi, inicio"><b>LONGI</b><span>Centro de distribución</span></a>
+  <a class="logo" href="#inicio" aria-label="Longi, inicio"><img src="img/logo-longi.svg" alt="Longi" width="118" height="40"><span>Centro de distribución</span></a>
   <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
   <nav id="nav">
    <a href="#servicios">Servicios</a>
@@ -219,8 +219,8 @@ footer .logo b{color:#fff}
   <p class="kicker">Experiencia comercial</p>
   <h2>También cerca del consumidor</h2>
   <div class="local">
-   <img src="img/local-frente.webp" alt="Frente del local de venta de congelados Longi" width="560" height="580" loading="lazy">
-   <img src="img/local-interior.webp" alt="Interior del local con freezers horizontales" width="560" height="580" loading="lazy">
+   <img src="img/local-frente.webp" alt="Salón de ventas del local Longi con freezers y la entrada al fondo" width="560" height="580" loading="lazy">
+   <img src="img/local-interior.webp" alt="Vista desde arriba del local Longi con freezers de congelados y helados" width="560" height="580" loading="lazy">
    <div class="t">
     <p>Nuestro local de venta de congelados forma parte de Longi y de nuestra experiencia en el canal comercial.</p>
     <p>Trabajamos con fabricantes, distribuidores y cadenas comerciales.</p>
@@ -259,7 +259,7 @@ footer .logo b{color:#fff}
 
 <footer>
  <div class="wrap">
-  <a class="logo" href="#inicio"><b>LONGI</b><span>Centro de distribución</span></a>
+  <a class="logo" href="#inicio"><img src="img/logo-longi.svg" alt="Longi" width="118" height="40"><span>Centro de distribución</span></a>
   <span>Parque Industrial Norte · San Nicolás de los Arroyos</span>
   <span>Más de 25 años en helados y congelados</span>
  </div>
